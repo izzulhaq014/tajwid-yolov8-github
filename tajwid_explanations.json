@@ -1,0 +1,72 @@
+{
+    "idzhar": {
+        "nama": "Idzhar",
+        "nama_arab": "إظهار",
+        "penjelasan": "Idzhar adalah hukum bacaan tajwid yang berarti 'jelas' atau 'terang'. Huruf nun mati atau tanwin bertemu dengan salah satu huruf idzhar (ا, ه, ع, ح, غ, خ), maka dibaca jelas tanpa dengung.",
+        "contoh": "مِنْ أَنْفُسِهِمْ (min anfusihim)",
+        "cara_baca": "Dibaca jelas tanpa dengung, huruf nun mati atau tanwin diucapkan dengan jelas.",
+        "huruf_idzhar": ["ا", "ه", "ع", "ح", "غ", "خ"],
+        "kategori": "Hukum Nun Mati dan Tanwin"
+    },
+    "idgham": {
+        "nama": "Idgham",
+        "nama_arab": "إدغام",
+        "penjelasan": "Idgham adalah hukum bacaan tajwid yang berarti 'memasukkan' atau 'meleburkan'. Huruf nun mati atau tanwin bertemu dengan salah satu huruf idgham, maka dibaca dengan memasukkan suara nun ke dalam huruf berikutnya.",
+        "contoh": "مِنْ رَبِّهِمْ (min rabbihim)",
+        "cara_baca": "Dibaca dengan meleburkan nun mati ke dalam huruf berikutnya dengan dengung.",
+        "huruf_idgham": ["ي", "ر", "م", "ل", "و", "ن"],
+        "kategori": "Hukum Nun Mati dan Tanwin"
+    },
+    "ikhfa": {
+        "nama": "Ikhfa",
+        "nama_arab": "إخفاء",
+        "penjelasan": "Ikhfa adalah hukum bacaan tajwid yang berarti 'menyembunyikan'. Huruf nun mati atau tanwin bertemu dengan salah satu huruf ikhfa, maka dibaca dengan menyembunyikan suara nun (antara idzhar dan idgham).",
+        "contoh": "مِنْ بَعْدِ (min ba'di)",
+        "cara_baca": "Dibaca dengan menyembunyikan nun mati, terdengar seperti dengung ringan.",
+        "huruf_ikhfa": ["ت", "ث", "ج", "د", "ذ", "ز", "س", "ش", "ص", "ض", "ط", "ظ", "ف", "ق", "ك"],
+        "kategori": "Hukum Nun Mati dan Tanwin"
+    },
+    "iqlab": {
+        "nama": "Iqlab",
+        "nama_arab": "إقلاب",
+        "penjelasan": "Iqlab adalah hukum bacaan tajwid yang berarti 'membalikkan'. Huruf nun mati atau tanwin bertemu dengan huruf ba (ب), maka dibaca dengan membalikkan suara nun menjadi mim.",
+        "contoh": "مِنْ بَعْدِ (min ba'di) - dibaca 'mim ba'di'",
+        "cara_baca": "Dibaca dengan membalikkan nun mati menjadi mim dengan dengung.",
+        "huruf_iqlab": ["ب"],
+        "kategori": "Hukum Nun Mati dan Tanwin"
+    },
+    "ghunnah": {
+        "nama": "Ghunnah",
+        "nama_arab": "غنة",
+        "penjelasan": "Ghunnah adalah dengung yang keluar dari hidung. Terjadi pada huruf mim dan nun yang bertasydid, atau pada idgham bighunnah.",
+        "contoh": "إِنَّ (inna), أُمَّةٌ (ummatun)",
+        "cara_baca": "Dibaca dengan dengung yang keluar dari hidung selama 2 harakat.",
+        "kategori": "Hukum Mim dan Nun Tasydid"
+    },
+    "mim_sukun": {
+        "nama": "Hukum Mim Mati",
+        "nama_arab": "حكم الميم الساكنة",
+        "penjelasan": "Hukum mim mati memiliki tiga keadaan: idzhar syafawi (bertemu dengan selain mim dan ba), idgham mimi (bertemu dengan mim), dan ikhfa syafawi (bertemu dengan ba).",
+        "contoh": "لَهُمْ أَمْرٌ (lahum amrun)",
+        "cara_baca": "Tergantung huruf yang mengikutinya.",
+        "kategori": "Hukum Mim Mati"
+    },
+    "mad": {
+        "nama": "Mad",
+        "nama_arab": "مد",
+        "penjelasan": "Mad adalah memanjangkan bacaan huruf mad (ا, و, ي) yang sebelumnya ada huruf berharakat. Terdapat berbagai jenis mad seperti mad thabi'i, mad wajib, mad jaiz, dll.",
+        "contoh": "قَالَ (qala), نُوحٍ (nuhin)",
+        "cara_baca": "Dibaca dengan memanjangkan suara sesuai jenis mad.",
+        "kategori": "Hukum Mad"
+    },
+    "qalqalah": {
+        "nama": "Qalqalah",
+        "nama_arab": "قلقلة",
+        "penjelasan": "Qalqalah adalah memantulkan suara pada huruf qalqalah (ق, ط, ب, ج, د) ketika berharakat sukun atau mati.",
+        "contoh": "يَدْخُلُ (yadkhulu), أَبْصَرَ (absara)",
+        "cara_baca": "Dibaca dengan memantulkan suara huruf qalqalah.",
+        "huruf_qalqalah": ["ق", "ط", "ب", "ج", "د"],
+        "kategori": "Hukum Qalqalah"
+    }
+}
+
